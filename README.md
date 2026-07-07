@@ -6,7 +6,7 @@ A modern, responsive, and interactive personal portfolio website showcasing my f
 
 ## 🚀 Live Demo
 
-🔗 https://your-portfolio-link.vercel.app/
+🔗 https://dhruv9636.github.io/personal-portfolio/
 
 > *(Replace with your live website URL after deployment.)*
 
