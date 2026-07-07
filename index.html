@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dhruv Sharma — Frontend Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ═══════════════ NAVBAR ═══════════════ -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">Dhruv<span>.dev</span></div>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ═══════════════ HERO ═══════════════ -->
+    <section id="hero">
+        <div class="hero-bg-orb orb-1"></div>
+        <div class="hero-bg-orb orb-2"></div>
+        <div class="hero-bg-orb orb-3"></div>
+
+        <div class="hero-content">
+            <div class="hero-text">
+                <p class="hero-greeting">Hello, I'm</p>
+                <h1 class="hero-name">
+                    <span class="first-name">Dhruv</span> 
+                    <span class="last-name">Sharma</span>
+                </h1>
+                <p class="hero-role">Frontend Web Developer</p>
+                <h2 class="hero-title">I build <span class="typing-text" id="typingText"></span></h2>
+                <p class="hero-description">
+                    I craft pixel-perfect, responsive web experiences that don't just look stunning — they perform. 
+                    From interactive UIs to blazing-fast web apps, I turn ideas into digital reality.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn-primary">View My Work →</a>
+                    <a href="#contact" class="btn-secondary">Let's Talk 💬</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">2+</div>
+                        <div class="stat-label">Years Experience</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">10+</div>
+                        <div class="stat-label">Projects Built</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">Client Satisfaction</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="hero-avatar-container">
+                    <div class="hero-avatar-ring"></div>
+                    <div class="hero-avatar-ring-2"></div>
+                    <div class="hero-avatar-inner">
+                        <img src="king.png" alt="Dhruv Sharma">
+                    </div>
+                    <div class="tech-badge">⚛️ React</div>
+                    <div class="tech-badge">▲ Next.js</div>
+                    <div class="tech-badge">🎨 Tailwind</div>
+                    <div class="tech-badge">⚡ JS</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ ABOUT ═══════════════ -->
+    <section id="about">
+        <div class="section-container">
+            <div class="section-header animate-on-scroll">
+                <p class="section-label">Get to know me</p>
+                <h2 class="section-title">About <span class="highlight">Me</span></h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-image-wrapper animate-on-scroll from-left">
+                    <div class="about-image-box">
+                        <img src="king-2.png" alt="Dhruv Sharma">
+                        <div class="about-image-badge">✅ Available for work</div>
+                    </div>
+                </div>
+
+                <div class="about-text animate-on-scroll from-right">
+                    <h3>I'm <span class="highlight">Dhruv Sharma</span>, a Frontend Developer</h3>
+                    <p>
+                        With 2+ years of hands-on experience in frontend development, I specialize in building modern, 
+                        responsive web applications using cutting-edge technologies. My focus is on creating seamless 
+                        user experiences with clean, maintainable code that scales.
+                    </p>
+                    <p>
+                        Whether it's a sleek landing page, a complex single-page application, or a full-stack web app — 
+                        I bring ideas to life with precision and creativity. Every pixel matters, every interaction counts, 
+                        and every project is a chance to create something remarkable.
+                    </p>
+                    <div class="about-highlights">
+                        <div class="about-highlight-item">
+                            <span class="icon">⚡</span>
+                            <span>Fast Performance</span>
+                        </div>
+                        <div class="about-highlight-item">
+                            <span class="icon">📱</span>
+                            <span>Responsive Design</span>
+                        </div>
+                        <div class="about-highlight-item">
+                            <span class="icon">🎨</span>
+                            <span>Modern UI/UX</span>
+                        </div>
+                        <div class="about-highlight-item">
+                            <span class="icon">🧹</span>
+                            <span>Clean Code</span>
+                        </div>
+                        <div class="about-highlight-item">
+                            <span class="icon">🔄</span>
+                            <span>Git Version Control</span>
+                        </div>
+                        <div class="about-highlight-item">
+                            <span class="icon">🚀</span>
+                            <span>SEO Optimized</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ SKILLS ═══════════════ -->
+    <section id="skills">
+        <div class="section-container">
+            <div class="section-header animate-on-scroll">
+                <p class="section-label">What I work with</p>
+                <h2 class="section-title">My <span class="highlight">Skills</span></h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="skills-grid">
+                <div class="skill-card animate-on-scroll">
+                    <span class="skill-icon">🌐</span>
+                    <span class="skill-name">HTML5</span>
+                    <span class="skill-level">Expert</span>
+                    <div class="skill-bar-container">
+                        <div class="skill-bar" data-width="95"></div>
+                    </div>
+                </div>
+                <div class="skill-card animate-on-scroll">
+                    <span class="skill-icon">🎨</span>
+                    <span class="skill-name">CSS3</span>
+                    <span class="skill-level">Expert</span>
+                    <div class="skill-bar-container">
+                        <div class="skill-bar" data-width="90"></div>
+                    </div>
+                </div>
+                <div class="skill-card animate-on-scroll">
+                    <span class="skill-icon">💨</span>
+                    <span class="skill-name">Tailwind</span>
+                    <span class="skill-level">Advanced</span>
+                    <div class="skill-bar-container">
+                        <div class="skill-bar" data-width="85"></div>
+                    </div>
+                </div>
+                <div class="skill-card animate-on-scroll">
+                    <span class="skill-icon">⚡</span>
+                    <span class="skill-name">JavaScript</span>
+                    <span class="skill-level">Advanced</span>
+                    <div class="skill-bar-container">
+                        <div class="skill-bar" data-width="88"></div>
+                    </div>
+                </div>
+                <div class="skill-card animate-on-scroll">
+                    <span class="skill-icon">⚛️</span>
+                    <span class="skill-name">React</span>
+                    <span class="skill-level">Advanced</span>
+                    <div class="skill-bar-container">
+                        <div class="skill-bar" data-width="82"></div>
+                    </div>
+                </div>
+                <div class="skill-card animate-on-scroll">
+                    <span class="skill-icon">▲</span>
+                    <span class="skill-name">Next.js</span>
+                    <span class="skill-level">Intermediate+</span>
+                    <div class="skill-bar-container">
+                        <div class="skill-bar" data-width="78"></div>
+                    </div>
+                </div>
+                <div class="skill-card animate-on-scroll">
+                    <span class="skill-icon">🔀</span>
+                    <span class="skill-name">Git</span>
+                    <span class="skill-level">Advanced</span>
+                    <div class="skill-bar-container">
+                        <div class="skill-bar" data-width="85"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ PROJECTS ═══════════════ -->
+    <section id="projects">
+        <div class="section-container">
+            <div class="section-header animate-on-scroll">
+                <p class="section-label">What I've built</p>
+                <h2 class="section-title">Featured <span class="highlight">Projects</span></h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="projects-grid">
+                <div class="project-card animate-on-scroll">
+                    <div class="project-preview">
+                        <div class="project-preview-bg p1">☕</div>
+                        <div class="project-overlay">
+                            <a class="live-btn" target="_blank" href="https://dhruv9636.github.io/coffee-shop-website/">Live Demo</a>
+                            <a class="code-btn" href="https://github.com/Dhruv9636/coffee-shop-website.git" target="_blank">Source Code</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Coffee Shop Website</h3>
+                        <p>A premium luxury coffee shop website with elegant dark theme, responsive layout, and smooth ordering system.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">HTML</span>
+                            <span class="project-tag">CSS</span>
+                            <span class="project-tag">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card animate-on-scroll">
+                    <div class="project-preview">
+                        <div class="project-preview-bg p2">✅</div>
+                        <div class="project-overlay">
+                            <a class="live-btn" href="https://dhruv9636.github.io/TO-DO/" target="_blank">Live Demo</a>
+                            <a class="code-btn" href="https://github.com/Dhruv9636/TO-DO.git" target="_blank">Source Code</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Todo App Pro</h3>
+                        <p>A sleek task management app with glassmorphic design, animations, and smooth CRUD operations.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">HTML</span>
+                            <span class="project-tag">CSS</span>
+                            <span class="project-tag">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card animate-on-scroll">
+                    <div class="project-preview">
+                        <div class="project-preview-bg p3">🎮</div>
+                        <div class="project-overlay">
+                            <a class="live-btn" href="https://dhruv9636.github.io/TIC-TAC-TOE/" target="_blank">Live Demo</a>
+                            <a class="code-btn" href="https://github.com/Dhruv9636/TIC-TAC-TOE.git" target="_blank">Source Code</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Arcade Game Hub</h3>
+                        <p>An interactive gaming platform with neon arcade theme, real-time gameplay, and vibrant animations.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">HTML</span>
+                            <span class="project-tag">CSS</span>
+                            <span class="project-tag">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ EXPERIENCE ═══════════════ -->
+    <section id="experience">
+        <div class="section-container">
+            <div class="section-header animate-on-scroll">
+                <p class="section-label">My journey</p>
+                <h2 class="section-title">Experience & <span class="highlight">Education</span></h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item animate-on-scroll">
+                    <div class="timeline-date">2026 — Present</div>
+                    <div class="timeline-title">Freelance Frontend Developer</div>
+                    <div class="timeline-company">Self-Employed</div>
+                    <div class="timeline-desc">
+                        Building modern, responsive web applications for clients worldwide. 
+                        Specializing in React and Next.js projects with pixel-perfect UI implementation 
+                        and performance optimization.
+                    </div>
+                </div>
+
+                <div class="timeline-item animate-on-scroll">
+                    <div class="timeline-date">2025 — 2026</div>
+                    <div class="timeline-title">Frontend Developer Intern</div>
+                    <div class="timeline-company">Tech Startup</div>
+                    <div class="timeline-desc">
+                        Developed responsive UI components, optimized web performance, 
+                        and collaborated with design teams to deliver high-quality user interfaces 
+                        using React and Tailwind CSS.
+                    </div>
+                </div>
+
+                <div class="timeline-item animate-on-scroll">
+                    <div class="timeline-date">2024 — 2025</div>
+                    <div class="timeline-title">Web Development Learner</div>
+                    <div class="timeline-company">Self-Taught Journey</div>
+                    <div class="timeline-desc">
+                        Started my web development journey — mastered HTML, CSS, JavaScript, 
+                        then progressed to React, Next.js, and modern frontend tooling. 
+                        Built multiple projects to solidify my skills.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ CONTACT ═══════════════ -->
+    <section id="contact">
+        <div class="section-container">
+            <div class="section-header animate-on-scroll">
+                <p class="section-label">Get in touch</p>
+                <h2 class="section-title">Let's <span class="highlight">Connect</span></h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info animate-on-scroll from-left">
+                    <h3>Have a project in mind? <span class="highlight">Let's talk!</span></h3>
+                    <p>
+                        I'm always open to new opportunities, freelance projects, and creative collaborations. 
+                        If you need a stunning website or web app, I'm just a message away.
+                    </p>
+                    <div class="contact-detail">
+                        <div class="contact-detail-icon">📧</div>
+                        <div class="contact-detail-text">
+                            <div class="label">Email</div>
+                            <div class="value">dhruvsharma@email.com</div>
+                        </div>
+                    </div>
+                    <div class="contact-detail">
+                        <div class="contact-detail-icon">📍</div>
+                        <div class="contact-detail-text">
+                            <div class="label">Location</div>
+                            <div class="value">India</div>
+                        </div>
+                    </div>
+                    <div class="contact-detail">
+                        <div class="contact-detail-icon">💼</div>
+                        <div class="contact-detail-text">
+                            <div class="label">Status</div>
+                            <div class="value" style="color: #34d399;">Available for work</div>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://github.com/dashboard" target="_blank" class="social-link" title="GitHub">🐙</a>
+                        <a href="#" class="social-link" title="LinkedIn">💼</a>
+                        <a href="#" class="social-link" title="Twitter">🐦</a>
+                        <a href="#" class="social-link" title="Portfolio">🌐</a>
+                    </div>
+                </div>
+
+                <div class="contact-form animate-on-scroll from-right">
+                    <form id="contactForm" action="https://formspree.io/f/meebdvqn" method="post">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" placeholder="John Doe" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Your Email</label>
+                                <input type="email" id="email" placeholder="john@email.com" name="email" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" placeholder="Project Inquiry" name="subject">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" placeholder="Tell me about your project..." name="message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit" id="submitBtn">Send Message 🚀</button>
+                        <div id="contactMsg" class="hide"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ FOOTER ═══════════════ -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">Dhruv<span>.dev</span></div>
+            <p class="footer-text">
+                Crafted with <span class="heart">❤️</span> and lots of ☕ by Dhruv Sharma — Built using HTML, CSS & JavaScript
+            </p>
+            <div class="footer-links">
+                <a href="#hero">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
