@@ -1,0 +1,96 @@
+/* CSS Reset & Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f8fafc;
+            color: #1e293b;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        /* Container Card Styling */
+        .container {
+            text-align: center;
+            max-width: 550px;
+            width: 100%;
+            background: #ffffff;
+            padding: 50px 30px;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.05);
+        }
+
+        /* 404 Text Styling */
+        .error-code {
+            font-size: 120px;
+            font-weight: 800;
+            line-height: 1;
+            color: #3b82f6; /* Premium Blue Color */
+            margin-bottom: 10px;
+            letter-spacing: -2px;
+        }
+
+        /* Heading */
+        h1 {
+            font-size: 28px;
+            font-weight: 700;
+            color: #0f172a;
+            margin-bottom: 16px;
+        }
+
+        /* Description Paragraph */
+        p {
+            font-size: 16px;
+            color: #64748b;
+            line-height: 1.6;
+            margin-bottom: 32px;
+        }
+
+        /* Home Button Styling */
+        .home-btn {
+            display: inline-block;
+            background-color: #3b82f6;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 14px 32px;
+            font-weight: 600;
+            font-size: 16px;
+            border-radius: 8px;
+            transition: all 0.2s ease-in-out;
+            box-shadow: 0 4px 6px -1px rgba(59, 130, 246, 0.2);
+        }
+
+        /* Button Hover Effect */
+        .home-btn:hover {
+            background-color: #2563eb;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(39, 99, 235, 0.3);
+        }
+
+        /* Button Active Effect */
+        .home-btn:active {
+            transform: translateY(0);
+        }
+
+        /* Responsive Tweaks */
+        @media (max-width: 480px) {
+            .error-code {
+                font-size: 90px;
+            }
+            h1 {
+                font-size: 24px;
+            }
+            p {
+                font-size: 14px;
+            }
+            .container {
+                padding: 40px 20px;
+            }
+        }

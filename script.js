@@ -34,8 +34,7 @@ const typingTexts = [
     "responsive web apps",
     "modern UIs",
     "pixel-perfect designs",
-    "React applications",
-    "Next.js projects"
+    "React applications"
 ];
 
 let textIndex = 0;
